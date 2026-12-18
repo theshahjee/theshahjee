@@ -1,79 +1,42 @@
 # Abdullah Mughees
 
-**AI & Backend Engineer**
-Building production AI platforms, voice agents, retrieval systems, and automation that runs at scale.
+AI and backend engineer in Multan, Pakistan. Full Stack and AI Engineer at [Neural Lines](https://neurallines.com/).
 
-Full Stack & AI Engineer @ [Neural Lines](https://neurallines.com/) · AI Solutions Architect & Co-Founder @ [Pseudobytes](https://pseudobytes.com)
-Based in Lahore, Pakistan ·
-Shipping for clients across Pakistan, Dubai, the US, the UK, and the EU
+[Portfolio](https://abdullah-mughees.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdullahmughees/) · [Medium](https://medium.com/@abdullah5mughees) · [Hugging Face](https://huggingface.co/theshahjee) · [Email](mailto:abdullah5mughees@gmail.com)
 
-[Portfolio](https://abdullah-mughees.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdullahmughees/) · [Hugging Face](https://huggingface.co/theshahjee) · [Email](mailto:abdullah5mughees@gmail.com)
+I build retrieval systems, voice agents, and pipelines that pull structure out of messy documents. I work mostly in Python, FastAPI, Django, LangChain and LangGraph, PostgreSQL, Docker and AWS.
 
----
+## What I'm working on
 
-## What I Build
+I'm the lead engineer on a question answering platform over classical Arabic texts. People use it in Arabic, English and Urdu, and around 4,000 people use it. The corpus is about 7.5 million pages, stored as 9.3 million vectors.
 
-I design and ship AI systems end to end. Architecture, backend, ML pipelines, frontend, cloud. Most of my work sits at the intersection of LLMs, real time systems, and business automation: retrieval over large document sets, voice agents that handle live phone calls, and pipelines that pull structure out of messy documents.
+A small model sits in front of the main one. It decides whether a question needs retrieval and rewrites the query. When retrieval is weak, it asks a clarifying question or declines to answer. English questions used to retrieve badly because the embedding model only handles Arabic, so I translate the query before embedding. On a small test of six query pairs, the overlap between English and Arabic results went from 0.15 to 0.83.
 
-Four years of shipping production systems. My bar is production. I care about systems that survive real traffic, real users, and real edge cases, not prototypes that crack the first time something unexpected happens.
+I'm also leading the AI voice receptionist offering at Neural Lines.
 
-## Selected Work
+## Earlier work
 
-### Sonoria · Voice AI SaaS
-AI voice assistant and booking platform for service businesses. Customers call, an AI handles the conversation, books appointments, and collects payments. OpenAI Realtime API + Twilio + Django Channels + Stripe Connect.
-Live calls at roughly $0.06 per minute, removing 15 to 20 hours a week of manual call handling per business.
+**Sonoria**, a voice agent product. It started on OpenAI's Realtime API and moved to our own pipeline on CUDA: a voice activity model, speech to text, an LLM, and text to speech. Moving routing decisions to a much smaller model cut response time from about 600 to 700ms to about 180ms, at roughly $0.06 a minute. It didn't reach production.
 
-### KodeReach · LinkedIn Automation SaaS
-Backend orchestration, browser automation, and scheduling infrastructure with LangChain agents and a Chrome extension.
-100+ paying clients, ~7,000 prospects qualified monthly.
+**Pace and AI Course Factory**, at IR Studios. Pace reviews dissertations against rubrics, and Course Factory turns source material into structured courses.
 
-### Pace · AI Dissertation Review
-Scores submissions against professor-defined rubrics with section-level feedback, on LangChain and GPT-4o.
-Review turnaround cut from ~6 hours to 25 minutes, university-wide adoption within one semester. Built at Industry Rockstar AI.
+**MX Hub**, at VerticalSols. A B2B wholesale platform on Django and PostgreSQL with Stripe payments, deployed on AWS.
 
-### AI Course Factory
-A 9-step platform that turns raw source material into structured, LMS-ready courses with generated content, video scripts, and one-click SCORM and xAPI export. Built at Industry Rockstar AI.
+## Public repos
 
-### PakistanLaw AI · Legal Research Assistant
-Research assistant over Pakistani civil, criminal, and constitutional law, built on Mistral and LangChain with Stripe-gated premium access.
+- [cinemind](https://github.com/theshahjee/cinemind): a self-hosted movie and TV recommender with pgvector, tests, CI and Docker.
+- [outbound-call-agent](https://github.com/theshahjee/outbound-call-agent): a FastAPI and Celery backend that places AI voice calls over Twilio or Vapi.
+- [nawa-speaking-studio](https://github.com/theshahjee/nawa-speaking-studio): a local-first speaking studio for Urdu and English.
+- [world-rps-bracket](https://github.com/theshahjee/world-rps-bracket): everyone on Earth in one rock paper scissors bracket.
 
-### Land Intelligence Platform
-Automated land due diligence for acquisition teams. Scores parcels from a single CSV upload against flood zones, wetlands, terrain slope, road access, protected land, and utility availability, then layers AI review of satellite imagery and a risk recommendation.
+Most of my production work is client code in private repos. I'm happy to walk through it on a call.
 
-### MX Hub and Khtwa · Commerce and Delivery Backends
-MX Hub: B2B wholesale platform on Django + PostgreSQL with Stripe payments, dockerized on AWS with zero downtime deploys, handling 10K+ daily transactions.
-Khtwa: food delivery backend with Redis caching and WebSocket live updates. Both built at Verticalsols.
+## Experience
 
-## Currently Working On
+- Neural Lines, Full Stack and AI Engineer, Sep 2025 to present
+- Pseudobytes, co-founder and AI Solutions Architect (part time), Nov 2024 to Dec 2025
+- IR Studios FFZ LLC, Dubai, Full Stack Developer, Sep 2024 to Jul 2025
+- VerticalSols, Multan, Software Engineer, Jul 2023 to Aug 2024
+- FAST NUCES, BS Computer Science, Aug 2019 to Jul 2023
 
-AI-powered products at Neural Lines across retrieval, document intelligence, and IoT platforms in production. Recent work includes a production multilingual retrieval-augmented QA platform over a large text corpus supporting 20+ languages, and a correction and template-learning layer for a document-processing platform that improves OCR resilience and extraction accuracy across varied layouts. Alongside that: latency work on the request pipeline, retrieval-quality audits of the vector search stack, and completion tracking and observability to eliminate silent failures in long AI outputs.
-
-Leading architecture and client delivery at Pseudobytes across voice AI, RAG systems, and full stack SaaS builds for US, UK, and EU clients.
-
-## Stack
-
-Backend: FastAPI, Django REST, Flask, Node.js, WebSockets, Celery, SQLAlchemy (async), Alembic
-AI/ML: RAG pipelines, LangChain, LangGraph, OpenAI API, OpenAI Realtime, Model Context Protocol, context caching, Document AI/OCR, Hugging Face, PyTorch, TensorFlow, Mistral
-Frontend: React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit
-Data: PostgreSQL, MySQL, MongoDB, Redis, Pinecone, FAISS
-Infra: Docker, AWS (EC2, S3, Lambda), GCP, Vercel, Nginx, CI/CD
-Integrations: Stripe, Twilio, Selenium, webhooks, CRMs
-Languages: Python, TypeScript, JavaScript, SQL, Bash, C++
-
-## Background
-
-BS in Computer Science, FAST NUCES (2019 to 2023).
-Full Stack & AI Engineer @ Neural Lines (Sep 2025 to present).
-Co-Founder & AI Solutions Architect @ Pseudobytes (2024 to present).
-Previously: Full Stack Developer @ Industry Rockstar AI, Dubai (2024 to 2025). Python & AI Developer @ Verticalsols (2023 to 2024). AI & Backend Developer, freelance (2022 to 2024).
-
-## How I Work
-
-I build systems the way I would want to inherit them. Clear architecture, honest documentation, strong observability, code that reads like the engineer cared whether the next person could ship without rewriting everything.
-
-Most of the interesting work is debugging: figuring out what is actually wrong, not what looks wrong. I prefer small sharp teams over large ones, and shipping over meetings. I write directly, move quickly, and take ownership from problem definition through production deployment.
-
-## Open To
-
-Backend and AI engineering roles, remote or in Pakistan, plus agency partnerships and advisory conversations.
-Reach me at [abdullah5mughees@gmail.com](mailto:abdullah5mughees@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/abdullahmughees/).
+I'm open to freelance builds and collaborations. The best way to reach me is [email](mailto:abdullah5mughees@gmail.com).
